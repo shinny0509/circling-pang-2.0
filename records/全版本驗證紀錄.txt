@@ -1,0 +1,139 @@
+2026-11-28：針對歸檔副本執行各版規則測試，包含 JS 語法檢查。
+本輪未重新執行瀏覽器測試；不代表真人手感或手把驗證。
+
+=== V2.0 | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap arms without moving ball; only next hit begins constant-speed transfer
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten, deducts once, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss spends energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+11 tests passed
+
+=== V2.1 | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap arms without moving ball; only next hit begins constant-speed transfer
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten, deducts once, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss spends energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+11 tests passed
+PASS both circular bumper faces reflect at normal and oblique angles without changing speed or spin
+PASS smash cannot cross side bumpers; collision gives no energy or score
+PASS bumper bonus is capped and clears on paddle hit, transfer and new serve
+PASS two diagonal interior bumpers reflect from every side and catch high-speed shots
+
+=== V2.2 | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap arms without moving ball; only next hit begins constant-speed transfer
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten, deducts once, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss spends energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+11 tests passed
+PASS both circular bumper faces reflect at normal and oblique angles without changing speed or spin
+PASS smash cannot cross side bumpers; collision gives no energy or score
+PASS bumper bonus is capped and clears on paddle hit, transfer and new serve
+PASS only two wall bumpers remain; former inner positions are unobstructed
+
+=== V3.0 | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap arms without moving ball; only next hit begins constant-speed transfer
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten, deducts once, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss spends energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+11 tests passed
+PASS both circular bumper faces reflect at normal and oblique angles without changing speed or spin
+PASS smash cannot cross side bumpers; collision gives no energy or score
+PASS bumper bonus is capped and clears on paddle hit, transfer and new serve
+PASS only two wall bumpers remain; former inner positions are unobstructed
+
+=== V3.1 | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap passes through center then hovers at mirrored receivable height until hit
+PASS CPU recognizes stationary hovering ball as receivable
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten without spending, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss retains energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+12 tests passed
+PASS both circular bumper faces reflect at normal and oblique angles without changing speed or spin
+PASS smash cannot cross side bumpers; collision gives no energy or score
+PASS bumper bonus is capped and clears on paddle hit, transfer and new serve
+PASS only two wall bumpers remain; former inner positions are unobstructed
+PASS swap charges only on actual hit, before hit reward, once for either player
+PASS either side scoring before reserved swap leaves energy intact and clears reservation on serve
+PASS scoring during charge or swing preserves energy and clears skill for both players
+PASS smash spends ten once on hit, then earns one; cancel costs nothing
+
+=== V3.2a | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap passes through center then hovers at mirrored receivable height until hit
+PASS CPU recognizes stationary hovering ball as receivable
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten without spending, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss retains energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+12 tests passed
+PASS both circular bumper faces reflect at normal and oblique angles without changing speed or spin
+PASS smash cannot cross side bumpers; collision gives no energy or score
+PASS bumper bonus is capped and clears on paddle hit, transfer and new serve
+PASS only two wall bumpers remain; former inner positions are unobstructed
+PASS swap charges only on actual hit, before hit reward, once for either player
+PASS either side scoring before reserved swap leaves energy intact and clears reservation on serve
+PASS scoring during charge or swing preserves energy and clears skill for both players
+PASS smash spends ten once on hit, then earns one; cancel costs nothing
+
+=== V3.2b | exit 0 ===
+PASS fixed ball speed at start and end
+PASS hit gains one energy, no contact farming, cap ten
+PASS swap passes through center then hovers at mirrored receivable height until hit
+PASS CPU recognizes stationary hovering ball as receivable
+PASS cannot stack swap or combine with charge; insufficient energy rejected
+PASS charge requires ten without spending, extends and cannot catch
+PASS release window smashes at 2x and gains energy, ordinary reply resets speed
+PASS miss retains energy; window expires; normal hit stays normal
+PASS defender priority awards only one energy with overlapping paddles
+PASS all four goals retain energy and reset skills and smash boost
+PASS CPU uses charge and release through shared rules
+PASS full match remains finite, capped energy, restart clean
+12 tests passed
+PASS both circular bumper faces reflect at normal and oblique angles without changing speed or spin
+PASS smash cannot cross side bumpers; collision gives no energy or score
+PASS bumper bonus is capped and clears on paddle hit, transfer and new serve
+PASS only two wall bumpers remain; former inner positions are unobstructed
+PASS swap charges only on actual hit, before hit reward, once for either player
+PASS either side scoring before reserved swap leaves energy intact and clears reservation on serve
+PASS scoring during charge or swing preserves energy and clears skill for both players
+PASS smash spends ten once on hit, then earns one; cancel costs nothing

@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-28",
+  "repository": "https://github.com/shinny0509/circling-pang-2.0",
+  "scope": "all existing named HTML versions from 2.0",
+  "versions": [
+    {
+      "version": "2.0",
+      "source": "circle-hockey/circling pang 2.0.html",
+      "archive_path": "versions/circling-pang-v2.0.html",
+      "sha256": "baf7b5c2cbafff27310301c2233f0a07bf826f2a586d41de5b948b3377964f00"
+    },
+    {
+      "version": "2.1",
+      "source": "circle-hockey/circling pang 2.1.html",
+      "archive_path": "versions/circling-pang-v2.1.html",
+      "sha256": "d40f30d579ce8e35e866dc541abca3f18fe5931d2cfe1281362f2417e016648b"
+    },
+    {
+      "version": "2.2",
+      "source": "circle-hockey/circling pang 2.2.html",
+      "archive_path": "versions/circling-pang-v2.2.html",
+      "sha256": "51de4cf8c128657959679598a57e1c6b39c79b859b52c8fb54e8774feddff5bf"
+    },
+    {
+      "version": "3.0",
+      "source": "circle-hockey/circling pang 3.0.html",
+      "archive_path": "versions/circling-pang-v3.0.html",
+      "sha256": "1484e013f2602f082b511951cf9be5ac43d5c1917f3b8e8cab48bd200052857f"
+    },
+    {
+      "version": "3.1",
+      "source": "circle-hockey/circling pang 3.1.html",
+      "archive_path": "versions/circling-pang-v3.1.html",
+      "sha256": "ea9d190bf84ab358db488090b7674d7a7ab8d6a1701c02ab90a2f4e90ffab73b"
+    },
+    {
+      "version": "3.2a",
+      "source": "circle-hockey/circling pang 3.2a.html",
+      "archive_path": "versions/circling-pang-v3.2a.html",
+      "sha256": "3facfc3b3837c41495c399a9c64977e28b7ac7cae0f53ef3c0f17e021ca24e08"
+    },
+    {
+      "version": "3.2b",
+      "source": "circle-hockey/circling pang 3.2b.html",
+      "archive_path": "versions/circling-pang-v3.2b.html",
+      "sha256": "964006c8cf9b3ec690be47806c17480e5b034e1a7932e4acaef6d91f6b8d0c90"
+    }
+  ]
+}
