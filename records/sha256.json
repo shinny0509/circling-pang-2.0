@@ -1,0 +1,19 @@
+{
+  "README.md": "ca901490a9aae34a250d585d18c832e43c9b989d8db49ec9f8041b35f42c80e3",
+  "records/export-metadata.json": "dabc384dabd29655a754fe7221eb22e9c8c9bc7db92e6a282a348d9631066fa1",
+  "records/qa/browser.cjs": "26e8aa060c6dc4182aabbf30ec0539de2418247d59b44bce8e3a1db7d9a68bd2",
+  "records/qa/charging.png": "8ea8b2fd17bccd96fa079991f47ab9432c362103b9ff22ef6dc5d0377b4875fe",
+  "records/qa/energy-full.png": "e22cec97823e6276b9f5a3bd3f2272ea57444199db74786a20f7b8cdce4e5c3a",
+  "records/qa/lobby.png": "dbd2ae1967bb836bd425f2ecb588abbebc72c51b9b17c7ee19c61e1c84fff513",
+  "records/qa/mobile.png": "1eaa1c9330f53a87b86089c13470dcd998e653785a5f1832a1db4ae787240ed9",
+  "records/qa/playing.png": "d1a7335ab0962fdf10e62a025d75a152256394e375e767a9cc25099967ca3e9e",
+  "records/qa/rules.cjs": "e98244a8a67410993b26b9fb4da257133ed2e945e97bee4dd3b7f357e2d5d630",
+  "records/原始版本說明.md": "3727efece5de93333dfffc8e968e0ad25611237ca6c68b6c09530e40562e578d",
+  "records/歸檔說明.md": "7600d639900775579768ba020bb0050dbce3b6e0b1b595fa75d2dfa409afe79d",
+  "records/設計與開發紀錄.txt": "3424b7f8443fd32f6d10ba24c35d40d1b18c37826ca103565e97c6c620bcb14e",
+  "records/雙按鍵與能量企畫.md": "6f2db6fa495f6cf54168551d1b6bdc2be4147379d6d2a16dda1d2bab80f2cf68",
+  "records/驗證紀錄.txt": "bbdb83a822312505cff405690c8188708b5e808180df8eade8856c6ad5baf4b4",
+  "versions/circling-pang-v2.0.html": "baf7b5c2cbafff27310301c2233f0a07bf826f2a586d41de5b948b3377964f00",
+  "跨組檢查紀錄.txt": "e32c5b23969916e67fc6091d8e03be98f806364e3de62d4823219a4ab2ede678",
+  "開啟操作與規則.txt": "86cb4e25b553e4f0589995190d833a7d403d6e9f719edc387c9b2b856d40de98"
+}

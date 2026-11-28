@@ -1,0 +1,14 @@
+{
+  "archive_date": "2026-11-28",
+  "timezone": "Asia/Taipei",
+  "version": "2.0",
+  "reference_repository": "https://github.com/shinny0509/circling-pang",
+  "reference_commit": "8e05b0f5a245aca4882d30bb29aa89486f4a4c06",
+  "source": "circle-hockey/circling pang 2.0.html",
+  "archive_path": "versions/circling-pang-v2.0.html",
+  "source_sha256": "baf7b5c2cbafff27310301c2233f0a07bf826f2a586d41de5b948b3377964f00",
+  "preservation": "byte-identical copy",
+  "conversation_record": "summary only; full transcript not exported",
+  "publication_authorized_date": "2026-11-28",
+  "target_repository": "https://github.com/shinny0509/circling-pang-2.0"
+}
